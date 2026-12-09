@@ -19,9 +19,9 @@ templates/
 
 | ID | 名称 | 封面 | 内容页 |
 |---|---|---|---|
-| [bupt-editorial-frame](templates/bupt-editorial-frame) | 北邮 · 学术书封双线框 | ✅ | — |
+| [editorial-frame](templates/editorial-frame) | 学术书封双线框 | ✅ | — |
 
-![bupt-editorial-frame](templates/bupt-editorial-frame/preview.png)
+![editorial-frame](templates/editorial-frame/preview.png)
 
 ## 使用方式
 

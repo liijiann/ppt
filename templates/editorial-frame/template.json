@@ -1,6 +1,6 @@
 {
-  "id": "bupt-editorial-frame",
-  "name": "北邮 · 学术书封双线框",
+  "id": "editorial-frame",
+  "name": "学术书封双线框",
   "slide_size": {
     "width_in": 13.333,
     "height_in": 7.5,
@@ -10,9 +10,9 @@
     "font": "Microsoft YaHei",
     "text_color": "0B1F33",
     "accent_colors": [
-      "003399",
       "0B1F33",
-      "5A6F87",
+      "334E68",
+      "8FA3BE",
       "E3E8EF"
     ]
   },
@@ -26,7 +26,7 @@
         "ph_type": "title",
         "ph_idx": 100,
         "x_in": 1.1,
-        "y_in": 2.45,
+        "y_in": 2.35,
         "w_in": 11.0,
         "h_in": 1.8,
         "font_pt": 40,
@@ -39,7 +39,7 @@
         "ph_type": "body",
         "ph_idx": 101,
         "x_in": 1.1,
-        "y_in": 4.6,
+        "y_in": 4.5,
         "w_in": 10.5,
         "h_in": 0.65,
         "font_pt": 22,
@@ -49,7 +49,7 @@
         "note": "姓名 学号"
       }
     },
-    "safe_area": "四周 0.57in 内为双线框装帧区，正文置于框内 x=1.10–12.1in；Logo 位于 (1.10, 0.85) 2.65×0.799in"
+    "safe_area": "四周 0.57in 内为双线框装帧区，正文置于框内 x=1.10–12.1in"
   },
   "content": null
 }
