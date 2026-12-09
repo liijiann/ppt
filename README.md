@@ -19,9 +19,9 @@ templates/
 
 | ID | 名称 | 封面 | 内容页 |
 |---|---|---|---|
-| [bupt-blueprint](templates/bupt-blueprint) | 北邮 · 蓝灰几何蓝图风 | ✅ | — |
+| [bupt-editorial-frame](templates/bupt-editorial-frame) | 北邮 · 学术书封双线框 | ✅ | — |
 
-![bupt-blueprint](templates/bupt-blueprint/preview.png)
+![bupt-editorial-frame](templates/bupt-editorial-frame/preview.png)
 
 ## 使用方式
 
